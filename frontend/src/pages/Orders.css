@@ -1,0 +1,288 @@
+.orders-container {
+  padding: 32px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.orders-header {
+  margin-bottom: 32px;
+}
+
+.orders-header h1 {
+  color: var(--primary-green);
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+.order-filters {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 2px solid var(--primary-green);
+  background: transparent;
+  color: var(--primary-green);
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--primary-green);
+  color: white;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.order-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px var(--shadow);
+}
+
+.order-header {
+  background: linear-gradient(135deg, var(--primary-green), var(--accent-green));
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-id {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.order-status-badge {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+  color: white;
+}
+
+.order-body {
+  padding: 24px;
+}
+
+.order-product-info h3 {
+  color: var(--primary-green);
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+.order-category {
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+
+.order-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.detail-box {
+  background: var(--cream);
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.detail-label {
+  color: var(--gray);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.detail-value {
+  color: var(--dark-gray);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.detail-value.price {
+  color: var(--orange);
+  font-size: 22px;
+}
+
+.order-parties {
+  background: var(--cream);
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.party-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.party-label {
+  color: var(--gray);
+  font-weight: 600;
+}
+
+.party-name {
+  color: var(--dark-gray);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.party-location {
+  color: var(--gray);
+}
+
+.logistics-info {
+  background: linear-gradient(135deg, var(--orange), var(--light-orange));
+  color: white;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.logistics-icon {
+  font-size: 24px;
+}
+
+.tracking-number {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.logistics-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.order-timeline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding: 20px;
+  background: var(--cream);
+  border-radius: 12px;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+}
+
+.timeline-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--gray);
+  border: 3px solid white;
+  box-shadow: 0 2px 4px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.timeline-step.completed .timeline-dot {
+  background: var(--accent-green);
+  transform: scale(1.2);
+}
+
+.timeline-label {
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 600;
+  text-align: center;
+}
+
+.timeline-step.completed .timeline-label {
+  color: var(--primary-green);
+}
+
+.timeline-line {
+  flex: 1;
+  height: 3px;
+  background: var(--gray);
+  margin: 0 8px;
+}
+
+.order-footer {
+  padding: 16px 24px;
+  background: var(--cream);
+  border-top: 1px solid #ddd;
+}
+
+.order-date {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.empty-icon {
+  font-size: 80px;
+  margin-bottom: 24px;
+}
+
+.empty-state h2 {
+  color: var(--primary-green);
+  margin-bottom: 12px;
+}
+
+.empty-state p {
+  color: var(--gray);
+}
+
+@media (max-width: 768px) {
+  .order-details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .order-timeline {
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  .timeline-line {
+    width: 3px;
+    height: 30px;
+    margin: 0;
+  }
+  
+  .logistics-actions {
+    flex-direction: column;
+  }
+  
+  .logistics-actions button {
+    width: 100%;
+  }
+}
